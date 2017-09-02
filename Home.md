@@ -1,7 +1,7 @@
 ## Welcome to the Cassandra wiki!
 ### I tell you how to install it and use it properly
 
-* First, install python3 link:https://www.python.org/downloads/(here)
+* First, install python3 https://www.python.org/downloads/
 * Then install pip3 
 `sudo apt-get install python3-pip`
 * install numpy dependency
